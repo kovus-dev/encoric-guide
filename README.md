@@ -2,6 +2,8 @@
 
 [Encoric](https://encoric.com/) is a TikTok slideshow maker by [Kovus](https://encoric.com/about) for **Windows, macOS and Linux**. Your AI agent connects to the desktop app through its local Model Context Protocol (MCP) server. You can check the connection without signing in to TikTok, setting up a posting service or making a post.
 
+[Watch the 75-second walkthrough and download the five example slides](https://encoric.com/guides/tiktok-photo-carousel).
+
 Already installed? [Connect your agent](#connect-your-agent) or [check the connection](#check-the-connection).
 
 ## Before you start

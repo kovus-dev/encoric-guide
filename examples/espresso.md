@@ -4,6 +4,8 @@ Portaro is a fictional espresso journal. The five finished slides below were ren
 
 ![Five finished 4:5 slides for the Portaro example](espresso.jpg)
 
+[Watch the recording on YouTube](https://youtu.be/OnbI1qODIiQ) or [open the transcript and download the slides](https://encoric.com/guides/tiktok-photo-carousel).
+
 ## Try the same sequence
 
 1. [Connect and test your agent](../README.md#check-the-connection). Add a product and five photos you can use, with their rights records.
