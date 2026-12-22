@@ -118,3 +118,5 @@ The optional [draft workflow](skills/encoric-draft/SKILL.md) describes those ste
 The installed Encoric 0.3.1 app on Linux returned 97 tools and the three formats above through its bundled MCP relay. In a separate, isolated development build of 0.3.1, a local MCP client created and verified a five-slide carousel. No accounts were connected or posts prepared in that demo. The instructions for Claude Code and Codex follow the app’s setup screens. Each client needs its own connection check after setup.
 
 [Supported tools](https://encoric.com/mcp-server) · [Release history](https://encoric.com/changelog) · [Support](mailto:hello@encoric.com)
+
+Encoric is made by [Kovus](https://kovus.dev/). The documentation and workflow files in this repository are MIT licensed ([LICENSE](LICENSE)); the Encoric app is not ([terms](https://encoric.com/terms)).
