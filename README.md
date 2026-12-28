@@ -1,6 +1,6 @@
 # Encoric MCP server: make TikTok carousels with Claude Code or Codex
 
-[Encoric](https://encoric.com/) is a desktop app for making TikTok photo carousels, also called slideshows. It runs on **Windows, macOS and Linux** and includes a local MCP (Model Context Protocol) server, so your own AI agent can draft, check and render the slides. A licence costs **US$99 once** for the first 50 buyers, then US$149. Agents can prepare a post, but only you can approve it.
+[Encoric](https://encoric.com/) is a desktop app for making TikTok photo carousels, also called slideshows. It runs on **Windows, macOS and Linux** and includes a local MCP (Model Context Protocol) server, so your own AI agent can draft, check and render the slides. A licence costs **US$99 once** for the first 50 licences, then US$149. Agents can prepare a post, but only you can approve it.
 
 This guide covers installing the app, connecting an agent and making a first draft. You can check the connection without signing in to TikTok or making a post.
 
